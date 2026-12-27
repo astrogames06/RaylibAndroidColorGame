@@ -6,3 +6,7 @@ adb install -r app\build\outputs\apk\debug\app-debug.apk
 
 :: Opens the App
 adb shell am start -n "com.raylib.raymob/.NativeLoader"
+
+adb install -r app\build\outputs\apk\debug\app-debug.apk
+
+adb logcat -s raylib
